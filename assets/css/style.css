@@ -413,6 +413,16 @@
       .partner-grid{display:grid;gap:20px}
       @media (min-width:860px){.partner-grid{grid-template-columns:1fr 1fr;align-items:start}}
 
+      /* ---------- winners ---------- */
+      .band-xmas{background:linear-gradient(180deg,#fdf3e0 0%,#fff 70%)}
+      .win-list{list-style:none;margin:18px 0;padding:0;display:grid;gap:10px}
+      .win-list li{display:flex;align-items:center;gap:14px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px 14px}
+      .win-medal{flex:none;width:46px;height:46px;border-radius:50%;background:var(--gold);color:#fff;display:flex;align-items:center;justify-content:center;font:800 1.25rem var(--display)}
+      .win-list li:nth-child(2) .win-medal{background:#9aa7ad}
+      .win-list li:nth-child(3) .win-medal{background:#b0713a}
+      .win-list strong{display:block;font-size:1.05rem;color:var(--navy-deep)}
+      .win-list em{display:block;font-style:normal;font-size:.85rem;color:var(--muted)}
+
       /* ---------- reviews ---------- */
       .reviews-avg{display:flex;align-items:center;gap:16px;padding-bottom:16px;border-bottom:1px solid var(--line);margin-bottom:18px}
       .reviews-avg .num{font:800 2.6rem/1 var(--display);color:var(--navy-deep);flex:none}
