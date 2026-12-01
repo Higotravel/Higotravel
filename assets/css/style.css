@@ -53,7 +53,7 @@
       .btn-light{background:#fff;color:var(--navy-deep);box-shadow:0 14px 28px -16px rgba(0,0,0,.5)}
 
       /* ---------- header ---------- */
-      .appbar{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.92);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+      .appbar{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.92);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-bottom:3px solid transparent;border-image:linear-gradient(90deg,#d92323 0 33%,#1e7a46 33% 66%,#f2a007 66% 100%) 1;padding-top:env(safe-area-inset-top,0px)}
       .appbar .in{min-height:62px;display:flex;align-items:center;gap:10px;max-width:1080px;margin:0 auto;padding:6px 20px}
       .appbar .logo{height:42px;width:auto;flex:none}
       .brand{flex:1;min-width:0;line-height:1.15}
